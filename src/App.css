@@ -1,0 +1,52 @@
+body {
+  background: linear-gradient(90deg, #171ea8, #373b92, #585cad);
+  color: white;
+}
+
+.header {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  list-style: none;
+}
+
+.navbar li {
+  cursor: pointer;
+}
+
+.eventDetails {
+  margin: 50px 20px;
+}
+
+.purpose {
+  font-size: 1.5rem;
+  letter-spacing: 1.2px;
+  text-align: center;
+}
+
+.theme {
+  font-size: 20px;
+}
+
+.highlight {
+  text-align: center;
+  border: 2px solid;
+  padding: 20px;
+}
+
+.schedule {
+  margin: 50px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer {
+  text-align: end;
+  margin: 30px;
+}
